@@ -46,8 +46,8 @@
       "name": "Home",
       "type": "url",
       "icon": "https://raw.githubusercontent.com/solodroidev/content/uploads/images/webview/icons/home.png",
-      "url": "http://topupguru.top",
-      "url_dark": "http://topupguru.top"
+      "url": "https://topupguru.top",
+      "url_dark": "https://topupguru.top"
     },
     {
       "name": "Portfolio",
